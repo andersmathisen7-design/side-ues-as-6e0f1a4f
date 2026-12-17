@@ -1,0 +1,14 @@
+# Ues AS
+
+- Bransje: Elektrisk installasjonsarbeid
+- Sted: Flateby
+- E-post: epost@ues.no
+- Telefon: 64 92 92 30
+
+## Tjenester
+
+- Elektrisk installasjon: Elektrisk installasjonsarbeid utført av elektriker i Flateby.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).

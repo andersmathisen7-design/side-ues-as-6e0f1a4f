@@ -1,0 +1,25 @@
+{
+  "name": "Ues AS",
+  "short_name": "Ues AS",
+  "description": "Ues AS er elektriker i Flateby og utfører elektrisk installasjonsarbeid. Ring oss eller send en e-post og fortell hva du trenger.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f2b705",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
